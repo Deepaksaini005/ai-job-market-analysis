@@ -1,0 +1,37 @@
+plt.plot(x, y,
+         color=None,
+         linestyle=None,
+         linewidth=None,
+         marker=None)
+
+
+plt.pie(x, labels=None, autopct=None, startangle=0,
+        colors=None, explode=None, shadow=False)
+
+
+plt.scatter(x, y,
+            s=None,
+            c=None,
+            marker=None,
+            cmap=None,
+            alpha=None,
+            linewidths=None,
+            edgecolors=None)
+
+
+plt.bar(x, height,
+        width=0.8,
+        color=None,
+        edgecolor=None,
+        linewidth=None)
+
+
+plt.hist(x,
+         bins=None,
+         color=None,
+         edgecolor=None,
+         alpha=None)
+
+
+ plt.stackplot(x, y1, y2, y3,
+              labels=None)

@@ -1,0 +1,31 @@
+sns.lineplot(x="column_name",
+             y="column_name",
+             data=df)
+
+sns.scatterplot(x="column_name",
+                y="column_name",
+                data=df,
+                hue=None,
+                size=None)
+
+ sns.barplot(x="column_name",
+            y="column_name",
+            data=df)               
+
+
+sns.countplot(x="column_name",
+              data=df)  
+
+sns.boxplot(x="CategoryColumn", y="NumericColumn", data=df)
+plt.show()
+
+ sns.histplot(data=df,
+             x="column_name",
+             bins=20,
+             kde=False)                    
+
+
+ sns.heatmap(df.corr(),
+            annot=True,
+            cmap="coolwarm")
+plt.show()            
